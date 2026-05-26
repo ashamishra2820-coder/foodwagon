@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FoodWagon | Responsive Food Delivery Template</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@200;300;400;600;700;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================ -->
+  <!-- NAVBAR -->
+  <!-- ============================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="navbar-inner">
+        <a href="index.html" class="navbar-brand">
+          <img src="./Logo.png" alt="logo" />
+        
+        </a>
+
+        <div class="navbar-location">
+          Deliver to: <i class="fas fa-map-marker-alt"></i>
+          <span class="fw-normal">Current Location </span>
+          <span>Mirpur 1 Bus Stand, Dhaka</span>
+        </div>
+
+        <div class="navbar-right">
+          <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input class="search-input" type="search" placeholder="Search Food" aria-label="Search" />
+          </div>
+          <button class="btn btn-white">
+            <i class="fas fa-user"></i> Login
+          </button>
+          <button class="hamburger" id="hamburger" aria-label="Open menu">
+           
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-header">
+      <a href="index.html" class="navbar-brand">
+        <img src="./Logo.png" alt="logo"
+          style="height:32px;" />
+        <span class="brand-text" style="font-size:20px;">foodwaGon</span>
+      </a>
+      <button class="mobile-nav-close" id="mobileClose">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <div class="mobile-nav-location">
+      Deliver to: <i class="fas fa-map-marker-alt"></i>
+      <span style="font-weight:400;">Current Location </span>
+      <span>Mirpur 1 Bus Stand, Dhaka</span>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#popular" class="mobile-nav-link">Popular Items</a>
+      <a href="#restaurants" class="mobile-nav-link">Restaurants</a>
+      <a href="#search-food" class="mobile-nav-link">Search by Food</a>
+      <a href="#deals" class="mobile-nav-link">Best Deals</a>
+    </nav>
+  </div>
+
+  <main class="main" id="top">
+
+    <!-- ============================================ -->
+    <!-- HERO SECTION -->
+    <!-- ============================================ -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="row">
+          <div class="col" style="flex:0 0 58.333%; max-width:58.333%; text-align:left; padding-right:40px;">
+            <h1 class="hero-title">Are you starving?</h1>
+            <h1 class="hero-subtitle">Within a few clicks, find meals that<br />are accessible near you</h1>
+
+            <div class="hero-card">
+              <div class="hero-card-body">
+                <div class="hero-tabs">
+                  <button class="hero-tab active" data-tab="delivery">
+                    <i class="fas fa-motorcycle"></i> Delivery
+                  </button>
+                  <button class="hero-tab" data-tab="pickup">
+                    <i class="fas fa-shopping-bag"></i> Pickup
+                  </button>
+                </div>
+
+                <div class="hero-tab-pane" id="delivery">
+                  <form class="hero-search-form" onsubmit="return false;">
+                    <div class="hero-search-input-wrap">
+                      <i class="fas fa-map-marker-alt"></i>
+                      <input class="hero-search-input" type="text" placeholder="Enter Your Address" />
+                    </div>
+                    <button class="hero-search-btn" type="submit">Find Food</button>
+                  </form>
+                </div>
+
+                <div class="hero-tab-pane" id="pickup" style="display:none;">
+                  <form class="hero-search-form" onsubmit="return false;">
+                    <div class="hero-search-input-wrap">
+                      <i class="fas fa-map-marker-alt"></i>
+                      <input class="hero-search-input" type="text" placeholder="Enter Your Address" />
+                    </div>
+                    <button class="hero-search-btn" type="submit">Find Food</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col hero-image" style="flex:0 0 41.666%; max-width:41.666%;">
+            <a href="#!"><img src="./gallery/hero-header.png"
+                alt="hero-header" /></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- DISCOUNT ITEMS -->
+    <!-- ============================================ -->
+    <section class="discount-section">
+      <div class="container">
+        <div class="discount-grid">
+          <div class="discount-card animate-on-scroll">
+            <a href="#!"><img src="./gallery/hero-header.png"
+                alt="hero-header" /></a>
+            <div class="discount-badge">
+              <span class="big-num">15</span><span class="pct">%</span>
+              <span class="off-text">Off</span>
+            </div>
+            <div class="discount-card-body">
+              <h5 class="discount-card-title">Flat Hill Slingback</h5>
+              <span class="discount-remaining">6 days Remaining</span>
+            </div>
+          </div>
+
+          <div class="discount-card animate-on-scroll">
+            <img src="./gallery/discount-item-2.png"
+              alt="Ocean Blue Ring" />
+            <div class="discount-badge">
+              <span class="big-num">10</span><span class="pct">%</span>
+              <span class="off-text">Off</span>
+            </div>
+            <div class="discount-card-body">
+              <h5 class="discount-card-title">Ocean Blue Ring</h5>
+              <span class="discount-remaining">6 days Remaining</span>
+            </div>
+          </div>
+
+          <div class="discount-card animate-on-scroll">
+            <img src="./gallery/discount-item-3.png"
+              alt="Brown Leathered Wallet" />
+            <div class="discount-badge">
+              <span class="big-num">25</span><span class="pct">%</span>
+              <span class="off-text">Off</span>
+            </div>
+            <div class="discount-card-body">
+              <h5 class="discount-card-title">Brown Leathered Wallet</h5>
+              <span class="discount-remaining">6 days Remaining</span>
+            </div>
+          </div>
+
+          <div class="discount-card animate-on-scroll">
+            <img src="./gallery/discount-item-4.png"
+              alt="Silverside Wristwatch" />
+            <div class="discount-badge">
+              <span class="big-num">20</span><span class="pct">%</span>
+              <span class="off-text">Off</span>
+            </div>
+            <div class="discount-card-body">
+              <h5 class="discount-card-title">Silverside Wristwatch</h5>
+              <span class="discount-remaining">6 days Remaining</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- HOW DOES IT WORK -->
+    <!-- ============================================ -->
+    <section class="how-section bg light" id="how-it-works">
+      <div class="container  ">
+        <h5 class="how-title">How does it work</h5>
+        <div class="how-grid">
+          <div class="how-step animate-on-scroll">
+            <img src="./gallery/location.png" height="112"
+              alt="Select location" />
+            <h5>Select location</h5>
+            <p>Choose the location where your food will be delivered.</p>
+          </div>
+          <div class="how-step animate-on-scroll">
+            <img src="./gallery/order.png" height="112"
+              alt="Choose order" />
+            <h5>Choose order</h5>
+            <p>Check over hundreds of menus to pick your favorite food</p>
+          </div>
+          <div class="how-step animate-on-scroll">
+            <img src="./gallery/pay.png" height="112"
+              alt="Pay advanced" />
+            <h5>Pay advanced</h5>
+            <p>It's quick, safe, and simple. Select several methods of payment</p>
+          </div>
+          <div class="how-step animate-on-scroll">
+            <img src="./gallery/meals.png" height="112"
+              alt="Enjoy meals" />
+            <h5>Enjoy meals</h5>
+            <p>Food is made and delivered directly to your home.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- POPULAR ITEMS -->
+    <!-- ============================================ -->
+    <section class="popular-section" id="popular">
+      <div class="container">
+        <h5 class="section-heading">Popular items</h5>
+        <div class="popular-grid">
+          <div class="popular-card animate-on-scroll">
+            <img src="./gallery/cheese-burger.png"
+              alt="Cheese Burger" />
+            <div class="popular-card-body">
+              <h5 class="popular-card-title">Cheese Burger</h5>
+              <div class="popular-card-restaurant"><i class="fas fa-map-marker-alt"></i> Burger Arena</div>
+              <span class="popular-card-price">$3.88</span>
+            </div>
+            <a class="order-btn" href="#!">Order now</a>
+          </div>
+
+          <div class="popular-card animate-on-scroll">
+            <img src="./gallery/toffes-cake.png"
+              alt="Toffe's Cake" />
+            <div class="popular-card-body">
+              <h5 class="popular-card-title">Toffe's Cake</h5>
+              <div class="popular-card-restaurant"><i class="fas fa-map-marker-alt"></i> Top Sticks</div>
+              <span class="popular-card-price">$4.00</span>
+            </div>
+            <a class="order-btn" href="#!">Order now</a>
+          </div>
+
+          <div class="popular-card animate-on-scroll">
+            <img src="./gallery/dancake.png" alt="Dancake" />
+            <div class="popular-card-body">
+              <h5 class="popular-card-title">Dancake</h5>
+              <div class="popular-card-restaurant"><i class="fas fa-map-marker-alt"></i> Cake World</div>
+              <span class="popular-card-price">$1.99</span>
+            </div>
+            <a class="order-btn" href="#!">Order now</a>
+          </div>
+
+          <div class="popular-card animate-on-scroll">
+            <img src="./gallery/crispy-sandwitch.png"
+              alt="Crispy Sandwitch" />
+            <div class="popular-card-body">
+              <h5 class="popular-card-title">Crispy Sandwitch</h5>
+              <div class="popular-card-restaurant"><i class="fas fa-map-marker-alt"></i> Fastfood Dine</div>
+              <span class="popular-card-price">$3.00</span>
+            </div>
+            <a class="order-btn" href="#!">Order now</a>
+          </div>
+
+          <div class="popular-card animate-on-scroll">
+            <img src="./gallery/thai-soup.png" alt="Thai Soup" />
+            <div class="popular-card-body">
+              <h5 class="popular-card-title">Thai Soup</h5>
+              <div class="popular-card-restaurant"><i class="fas fa-map-marker-alt"></i> Foody Man</div>
+              <span class="popular-card-price">$2.79</span>
+            </div>
+            <a class="order-btn" href="#!">Order now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FEATURED RESTAURANTS -->
+    <!-- ============================================ -->
+    <section class="restaurants-section" id="restaurants">
+      <div class="container">
+        <h5 class="section-heading">Featured Restaurants</h5>
+        <div class="restaurants-grid">
+          <div class="restaurant-card animate-on-scroll">
+            <img class="main-img" src="./gallery/food-world.png"
+              alt="Food World" />
+            <div class="restaurant-badges">
+              <span class="badge badge-danger"><i class="fas fa-tag"></i> 20% off</span>
+              <span class="badge badge-primary"><i class="fas fa-clock"></i> Fast</span>
+            </div>
+            <div class="restaurant-card-body">
+              <div class="restaurant-info">
+                <img class="restaurant-logo"
+                  src="./gallery/food-world-logo.png" alt="" />
+                <div>
+                  <h5 class="restaurant-name">Food world</h5>
+                  <span class="restaurant-rating"><i class="fas fa-star"></i> 46</span>
+                </div>
+              </div>
+              <span class="badge-soft-danger">Opens Tomorrow</span>
+            </div>
+          </div>
+
+          <div class="restaurant-card animate-on-scroll">
+            <img class="main-img" src="./gallery/pizza-hub.png"
+              alt="Pizza Hub" />
+            <div class="restaurant-badges">
+              <span class="badge badge-danger"><i class="fas fa-tag"></i> 10% off</span>
+              <span class="badge badge-primary"><i class="fas fa-clock"></i> Fast</span>
+            </div>
+            <div class="restaurant-card-body">
+              <div class="restaurant-info">
+                <img class="restaurant-logo"
+                  src="./gallery/pizzahub-logo.png" alt="" />
+                <div>
+                  <h5 class="restaurant-name">Pizza hub</h5>
+                  <span class="restaurant-rating"><i class="fas fa-star"></i> 40</span>
+                </div>
+              </div>
+              <span class="badge-soft-danger">Opens Tomorrow</span>
+            </div>
+          </div>
+
+          <div class="restaurant-card animate-on-scroll">
+            <img class="main-img" src="./gallery/donuts-hut.png"
+              alt="Donuts hut" />
+            <div class="restaurant-badges">
+              <span class="badge badge-danger"><i class="fas fa-tag"></i> 15% off</span>
+              <span class="badge badge-primary"><i class="fas fa-clock"></i> Fast</span>
+            </div>
+            <div class="restaurant-card-body">
+              <div class="restaurant-info">
+                <img class="restaurant-logo"
+                  src="./gallery/donuts-hut-logo.png" alt="" />
+                <div>
+                  <h5 class="restaurant-name">Donuts hut</h5>
+                  <span class="restaurant-rating"><i class="fas fa-star"></i> 20</span>
+                </div>
+              </div>
+              <span class="badge-soft-success">Open Now</span>
+            </div>
+          </div>
+
+          <div class="restaurant-card animate-on-scroll">
+            <img class="main-img" src="./gallery/donuthut.png"
+              alt="Donuts hut" />
+            <div class="restaurant-badges">
+              <span class="badge badge-danger"><i class="fas fa-tag"></i> 15% off</span>
+              <span class="badge badge-primary"><i class="fas fa-clock"></i> Fast</span>
+            </div>
+            <div class="restaurant-card-body">
+              <div class="restaurant-info">
+                <img class="restaurant-logo"
+                  src="./gallery/donuts-hut-logo.png" alt="" />
+                <div>
+                  <h5 class="restaurant-name">Donuts hut</h5>
+                  <span class="restaurant-rating"><i class="fas fa-star"></i> 50</span>
+                </div>
+              </div>
+              <span class="badge-soft-success">Open Now</span>
+            </div>
+          </div>
+
+          <div class="restaurant-card animate-on-scroll">
+            <img class="main-img"
+              src="./gallery/ruby-tuesday.png"
+              alt="Ruby tuesday" />
+            <div class="restaurant-badges">
+              <span class="badge badge-danger"><i class="fas fa-tag"></i> 10% off</span>
+              <span class="badge badge-primary"><i class="fas fa-clock"></i> Fast</span>
+            </div>
+            <div class="restaurant-card-body">
+              <div class="restaurant-info">
+                <img class="restaurant-logo"
+                  src="./gallery/ruby-tuesday-logo.png" alt="" />
+                <div>
+                  <h5 class="restaurant-name">Ruby tuesday</h5>
+                  <span class="restaurant-rating"><i class="fas fa-star"></i> 50</span>
+                </div>
+              </div>
+              <span class="badge-soft-success">Open Now</span>
+            </div>
+          </div>
+
+          <div class="restaurant-card animate-on-scroll">
+            <img class="main-img" src="./gallery/kuakata.png"
+              alt="Kuakata Fried Chicken" />
+            <div class="restaurant-badges">
+              <span class="badge badge-danger"><i class="fas fa-tag"></i> 10% off</span>
+              <span class="badge badge-primary"><i class="fas fa-clock"></i> Fast</span>
+            </div>
+            <div class="restaurant-card-body">
+              <div class="restaurant-info">
+                <img class="restaurant-logo"
+                  src="./gallery/kuakata-logo.png" alt="" />
+                <div>
+                  <h5 class="restaurant-name">Kuakata Fried Chicken</h5>
+                  <span class="restaurant-rating"><i class="fas fa-star"></i> 50</span>
+                </div>
+              </div>
+              <span class="badge-soft-success">Open Now</span>
+            </div>
+          </div>
+
+          <div class="restaurant-card animate-on-scroll">
+            <img class="main-img" src="./gallery/red-square.png"
+              alt="Red Square" />
+            <div class="restaurant-badges">
+              <span class="badge badge-danger"><i class="fas fa-tag"></i> 10% off</span>
+              <span class="badge badge-primary"><i class="fas fa-clock"></i> Fast</span>
+            </div>
+            <div class="restaurant-card-body">
+              <div class="restaurant-info">
+                <img class="restaurant-logo"
+                  src="./gallery/red-square-logo.png" alt="" />
+                <div>
+                  <h5 class="restaurant-name">Kuakata Fried Chicken</h5>
+                  <span class="restaurant-rating"><i class="fas fa-star"></i> 50</span>
+                </div>
+              </div>
+              <span class="badge-soft-success">Open Now</span>
+            </div>
+          </div>
+
+          <div class="restaurant-card animate-on-scroll">
+            <img class="main-img" src="./gallery/taco-bell.png"
+              alt="Taco bell" />
+            <div class="restaurant-badges">
+              <span class="badge badge-danger"><i class="fas fa-tag"></i> 10% off</span>
+              <span class="badge badge-primary"><i class="fas fa-clock"></i> Fast</span>
+            </div>
+            <div class="restaurant-card-body">
+              <div class="restaurant-info">
+                <img class="restaurant-logo"
+                  src="./gallery/taco-bell-logo.png" alt="" />
+                <div>
+                  <h5 class="restaurant-name">Taco bell</h5>
+                  <span class="restaurant-rating"><i class="fas fa-star"></i> 50</span>
+                </div>
+              </div>
+              <span class="badge-soft-success">Open Now</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center; margin-top:24px;">
+          <a class="view-all-btn" href="#!">View All <i class="fas fa-chevron-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SEARCH BY FOOD -->
+    <!-- ============================================ -->
+    <section class="search-food-section" id="search-food">
+      <div class="container">
+        <div class="search-food-header">
+          <h5>Search by Food</h5>
+          <a href="#">VIEW ALL <i class="fas fa-chevron-right"></i></a>
+        </div>
+        <div class="search-food-grid">
+          <div class="search-food-card animate-on-scroll">
+            <img src="./gallery/pizza.png" alt="Pizza" />
+            <h5>pizza</h5>
+          </div>
+          <div class="search-food-card animate-on-scroll">
+            <img src="./gallery/burger.png" alt="Burger" />
+            <h5>Burger</h5>
+          </div>
+          <div class="search-food-card animate-on-scroll">
+            <img src="./gallery/noodles.png" alt="Noodles" />
+            <h5>Noodles</h5>
+          </div>
+          <div class="search-food-card animate-on-scroll">
+            <img src="./gallery/sub-sandwich.png"
+              alt="Sub-sandwiches" />
+            <h5>Sub-sandwiches</h5>
+          </div>
+          <div class="search-food-card animate-on-scroll">
+            <img src="./gallery/chowmein.png" alt="Chowmein" />
+            <h5>Chowmein</h5>
+          </div>
+          <div class="search-food-card animate-on-scroll">
+            <img src="./gallery/steak.png" alt="Steak" />
+            <h5>Steak</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FEATURES: Daily Discounts / Live Tracking / Quick Delivery -->
+    <!-- ============================================ -->
+    <section class="features-section">
+      <div class="container">
+        <div class="features-card">
+          <div class="features-grid">
+            <div class="feature-item">
+              <img src="./icons/discounts.png " width="100"    alt="Daily Discounts" />
+              <h2>Daily<br />Discounts</h2>
+            </div>
+            <div class="feature-divider"></div>
+            <div class="feature-item">
+              <img src="./icons/live-tracking.png" width="100"
+                alt="Live Tracking" />
+              <h2>Live Tracking</h2>
+            </div>
+            <div class="feature-divider"></div>
+            <div class="feature-item">
+              <img src="./icons/quick-delivery.png" width="100"
+                alt="Quick Delivery" />
+              <h2>Quick Delivery</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-cta">
+          <div class="row" style="align-items:flex-end;">
+            <div class="col app-cta-image" style="flex:0 0 41.666%; max-width:41.666%;">
+              <img src="./gallery/phone-cta-one.png" alt="App" />
+            </div>
+            <div class="col app-cta-text" style="flex:0 0 50%; max-width:50%;">
+              <h1>Install the app</h1>
+              <p>It's never been easier to order food. Look for the finest discounts and you'll be lost in a world of
+                delectable food.</p>
+              <div class="app-store-badges">
+                <a href="https://www.apple.com/app-store/" target="_blank">
+                  <img src="https://themewagon.github.io/foodwagon/v1.0.0/assets/img/gallery/app-store.svg" width="160"
+                    alt="App Store" />
+                </a>
+                <a href="https://play.google.com/store/apps" target="_blank">
+                  <img src="https://themewagon.github.io/foodwagon/v1.0.0/assets/img/gallery/google-play.svg"
+                    width="160" alt="Google Play" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- DEAL: Crispy Sandwiches -->
+    <!-- ============================================ -->
+    <section class="deal-section" id="deals">
+      <div class="container">
+        <div class="deal-card animate-on-scroll">
+          <div class="row">
+            <div class="col deal-card-image" style="flex:0 0 58.333%; max-width:58.333%; order:2;">
+              <img src="./gallery/crispy-sandwitch.png"
+                alt="Crispy Sandwiches" />
+            </div>
+            <div class="col deal-card-content" style="flex:0 0 41.666%; max-width:41.666%; order:1;">
+              <h1>Best deals <span>Crispy Sandwiches</span></h1>
+              <p>Enjoy the large size of sandwiches. Complete your meal with the perfect slice of sandwiches.</p>
+              <a class="deal-order-btn" href="#!">PROCEED TO ORDER <i class="fas fa-chevron-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- DEAL: Fried Chicken -->
+    <!-- ============================================ -->
+    <section class="deal-section">
+      <div class="container">
+        <div class="deal-card animate-on-scroll">
+          <div class="row">
+            <div class="col deal-card-image" style="flex:0 0 58.333%; max-width:58.333%; order:1;">
+              <img src="./gallery/fried-chicken.png"
+                alt="Fried Chicken" />
+            </div>
+            <div class="col deal-card-content" style="flex:0 0 41.666%; max-width:41.666%; order:2;">
+              <h1>Celebrate parties with <span>Fried Chicken</span></h1>
+              <p>Get the best fried chicken smeared with a lip smacking lemon chili flavor. Check out best deals for
+                fried chicken.</p>
+              <a class="deal-order-btn" href="#!">PROCEED TO ORDER <i class="fas fa-chevron-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- DEAL: Pizza -->
+    <!-- ============================================ -->
+    <section class="deal-section">
+      <div class="container">
+        <div class="deal-card animate-on-scroll">
+          <div class="row">
+            <div class="col deal-card-image" style="flex:0 0 58.333%; max-width:58.333%; order:2;">
+              <img src="./gallery/pizza.png" alt="Pizza" />
+            </div>
+            <div class="col deal-card-content" style="flex:0 0 41.666%; max-width:41.666%; order:1;">
+              <h1>Wanna eat hot & <span>spicy Pizza?</span></h1>
+              <p>Pair up with a friend and enjoy the hot and crispy pizza pops. Try it with the best deals.</p>
+              <a class="deal-order-btn" href="#!">PROCEED TO ORDER <i class="fas fa-chevron-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- CTA BANNER: Ready to Order -->
+    <!-- ============================================ -->
+    <section class="cta-banner">
+      <div class="container">
+        <div class="cta-banner-inner">
+          <h1>Are you ready to order <br />with the best deals?</h1>
+          <a class="deal-order-btn" href="#" style="background:var(--danger);">PROCEED TO ORDER <i
+              class="fas fa-chevron-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FOOTER -->
+    <!-- ============================================ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-cities">
+          <h5>OUR TOP CITIES</h5>
+          <div class="footer-cities-grid">
+            <ul>
+              <li><a href="#!">San Francisco</a></li>
+              <li><a href="#!">Miami</a></li>
+              <li><a href="#!">San Diego</a></li>
+              <li><a href="#!">East Bay</a></li>
+              <li><a href="#!">Long Beach</a></li>
+            </ul>
+            <ul>
+              <li><a href="#!">Los Angeles</a></li>
+              <li><a href="#!">Washington DC</a></li>
+              <li><a href="#!">Seattle</a></li>
+              <li><a href="#!">Portland</a></li>
+              <li><a href="#!">Nashville</a></li>
+            </ul>
+            <ul>
+              <li><a href="#!">New York City</a></li>
+              <li><a href="#!">Orange County</a></li>
+              <li><a href="#!">Atlanta</a></li>
+              <li><a href="#!">Charlotte</a></li>
+              <li><a href="#!">Denver</a></li>
+            </ul>
+            <ul>
+              <li><a href="#!">Chicago</a></li>
+              <li><a href="#!">Phoenix</a></li>
+              <li><a href="#!">Las Vegas</a></li>
+              <li><a href="#!">Sacramento</a></li>
+              <li><a href="#!">Oklahoma City</a></li>
+            </ul>
+            <ul>
+              <li><a href="#!">Columbus</a></li>
+              <li><a href="#!">New Mexico</a></li>
+              <li><a href="#!">Albuquerque</a></li>
+              <li><a href="#!">Sacramento</a></li>
+              <li><a href="#!">New Orleans</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="footer-links-grid">
+          <div>
+            <h5>COMPANY</h5>
+            <ul>
+              <li><a href="#!">About Us</a></li>
+              <li><a href="#!">Team</a></li>
+              <li><a href="#!">Careers</a></li>
+              <li><a href="#!">Blog</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5>CONTACT</h5>
+            <ul>
+              <li><a href="#!">Help & Support</a></li>
+              <li><a href="#!">Partner with us</a></li>
+              <li><a href="#!">Ride with us</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5>LEGAL</h5>
+            <ul>
+              <li><a href="#!">Terms & Conditions</a></li>
+              <li><a href="#!">Refund & Cancellation</a></li>
+              <li><a href="#!">Privacy Policy</a></li>
+              <li><a href="#!">Cookie Policy</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5>LEGAL</h5>
+            <ul>
+              <li><a href="#!">Terms & Conditions</a></li>
+              <li><a href="#!">Refund & Cancellation</a></li>
+              <li><a href="#!">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5 style="color:var(--text-500);">FOLLOW US</h5>
+            <div class="footer-social">
+              <a href="#!"><i class="fab fa-instagram"></i></a>
+              <a href="#!"><i class="fab fa-facebook"></i></a>
+              <a href="#!"><i class="fab fa-twitter"></i></a>
+            </div>
+            <h3>Receive exclusive offers and <br />discounts in your mailbox</h3>
+            <div class="footer-subscribe">
+              <div class="footer-subscribe-input">
+                <i class="fas fa-envelope"></i>
+                <input type="email" placeholder="Enter Email" aria-label="email" />
+              </div>
+              <button class="footer-subscribe-btn">Subscribe</button>
+            </div>
+          </div>
+        </div>
+
+        <hr style="border-color:rgba(255,255,255,0.06);" />
+
+        <div class="footer-bottom">
+          <p>All rights Reserved &copy; Your Company, 2021</p>
+          <p>Made with <span class="heart"><i class="fas fa-heart"></i></span> by <
+              </p>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
